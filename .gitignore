@@ -22,10 +22,13 @@ dist/
 
 # IDE
 .idea/
+.vscode/
 *.swp
 *.swo
 
 # Environment
+.env
+.env.*
 !.env.example
 
 # OS
@@ -38,4 +41,3 @@ Thumbs.db
 # Uploads
 uploads/
 test_uploads/
-config.bat
